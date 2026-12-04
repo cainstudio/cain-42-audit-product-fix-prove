@@ -1,0 +1,5 @@
+{
+ "command": "python3 -m cain_audit.cli selftest",
+ "result": "7/7 products produce a self-verifying delivery bundle",
+ "evidence_class": "MEASURED_LOCAL_SOURCE_WITHHELD"
+}
